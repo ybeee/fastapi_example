@@ -1,0 +1,6 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8660:8660"
+    restart: unless-stopped
